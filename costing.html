@@ -1,0 +1,454 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>4. Costing — SEBI Grade A General Notes</title><style>:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--warn:#fbbf24;--good:#34d399}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+header{background:#020617;padding:20px 16px;position:sticky;top:0;z-index:10;border-bottom:1px solid #334155}
+header h1{margin:0;font-size:20px}nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+nav a{color:var(--accent);text-decoration:none;background:var(--card);padding:6px 12px;border-radius:999px;font-size:14px}
+nav a:hover{background:#334155}main{max-width:960px;margin:auto;padding:16px}
+h2{color:var(--accent);border-bottom:2px solid #334155;padding-bottom:6px;margin-top:32px}
+h3{color:#7dd3fc;margin-top:22px}h4{color:#bae6fd}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid #475569;padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#334155}tr:nth-child(even){background:#16213a}
+.formula{background:#082f49;border-left:4px solid var(--accent);padding:10px 14px;margin:10px 0;border-radius:6px;font-family:ui-monospace,monospace}
+.trap{background:#451a03;border-left:4px solid var(--warn);padding:10px 14px;margin:10px 0;border-radius:6px}
+.tip{background:#022c22;border-left:4px solid var(--good);padding:10px 14px;margin:10px 0;border-radius:6px}
+.card{background:var(--card);border-radius:12px;padding:18px;margin:14px 0}
+.card a{color:var(--accent);font-size:18px;font-weight:600;text-decoration:none}
+.muted{color:var(--muted)}ul,ol{padding-left:22px}li{margin:4px 0}
+input#q{width:100%;padding:12px;border-radius:8px;border:1px solid #475569;background:#020617;color:var(--text);font-size:16px}
+footer{padding:24px 16px;color:var(--muted);text-align:center;font-size:13px}
+@media print{header{position:static}body{background:#fff;color:#000}nav{display:none}}
+</style></head><body><header><h1>SEBI Grade A — General Stream Notes</h1><nav><a href="index.html">Home</a><a href="#accountancy">1. Commerce & Accountancy</a><a href="#management">2. Management</a><a href="#finance">3. Finance</a><a href="#costing">4. Costing</a><a href="#companies-act">5. Companies Act 2013</a><a href="#economics">6. Economics</a><a href="#resources">Free Resources</a><a href="#pattern">Pattern</a></nav></header><main><h2>4. Costing</h2><h2>Costing — Cost &amp; Management Accounting</h2>
+<p><strong>Official scope:</strong> cost/management accounting, costing methods, standard/marginal costing, budgetary control, JIT, Kaizen, 5S, Six Sigma. Expect definitions/classification, formula substitution, and interpretation. Learn formulas with <em>sign conventions</em>; most traps are sign, denominator, or irrelevant cost.</p>
+
+<h3>1. Concepts: cost, costing, cost accounting, management accounting</h3>
+<ul>
+<li><strong>Cost</strong> = resources sacrificed, measured in money, to obtain goods/services. <strong>Costing</strong> = process/technique of ascertaining cost. <strong>Cost accounting</strong> = recording, classifying, allocating and reporting cost data. <strong>Cost accountancy</strong> = wider application of costing principles, methods and techniques for control and decisions.</li>
+<li><strong>Management accounting</strong> = presenting accounting and other data to management for planning, control and decision-making. It uses financial accounting, cost accounting, statistics, economics and operations research; it is not legally compulsory, has no rigid format, is mainly future-oriented, and reports to internal users.</li>
+<li><strong>Objectives of cost accounting:</strong> ascertain cost per unit/job/process; control cost and reduce waste; fix selling price and prepare quotations/tenders; determine profit by product/department; value closing stock/WIP; assist make-or-buy, product-mix, expansion, shutdown and pricing decisions; provide data for budgets and standards.</li>
+<li><strong>Cost centre</strong> = location/person/equipment for which costs are controlled (production, service, personal/impersonal, operation, process). <strong>Profit centre:</strong> revenue + cost. <strong>Investment centre:</strong> also capital/ROI.</li>
+<li><strong>Cost unit</strong> = unit of product/service whose cost is measured: tonne (steel/cement), kWh (power), passenger-km (bus), tonne-km (goods transport), room-day (hotel), patient-day (hospital), litre (oil), metre (cloth), number (car). <strong>Composite cost unit</strong> combines two measures, e.g. passenger-km, tonne-km.</li>
+<li><strong>Installing a costing system</strong> needs clear objectives, simple forms, cooperation and cost-benefit (must not cost more than it saves). <strong>Limits:</strong> expense, estimates/apportionments, method-dependent results.</li>
+</ul>
+<table>
+<tr><th>Point</th><th>Financial accounting</th><th>Cost accounting</th><th>Management accounting</th></tr>
+<tr><td>Users/purpose</td><td>External; overall profit &amp; financial position</td><td>Internal; unit/product cost &amp; control</td><td>Internal; planning, control, decisions</td></tr>
+<tr><td>Time focus</td><td>Past, historical</td><td>Past and present; standards for future</td><td>Mainly future (budgets, forecasts)</td></tr>
+<tr><td>Compulsion/format</td><td>Statutory, prescribed formats</td><td>Generally voluntary (cost records/audit where notified)</td><td>Voluntary, flexible format</td></tr>
+<tr><td>Analysis</td><td>Whole business, by nature of expense</td><td>By product, job, process, centre, function</td><td>Whatever analysis decision needs</td></tr>
+<tr><td>Stock valuation</td><td>Cost or NRV, whichever lower</td><td>Usually cost of production</td><td>As relevant to decision</td></tr>
+</table>
+<p class="trap"><strong>Trap:</strong> Cost accounting is not merely “finding cost”. Control, pricing, stock valuation and decisions are equally examinable. Management accounting is wider than cost accounting; cost data is one of its inputs.</p>
+
+<h3>2. Classification of cost — the master table</h3>
+<table>
+<tr><th>Basis</th><th>Types and meaning</th><th>Exam example / note</th></tr>
+<tr><td>Element (nature)</td><td><strong>Material</strong> (substance), <strong>Labour</strong> (human effort), <strong>Expenses</strong> (other services: rent, power, depreciation)</td><td>Each may be direct or indirect.</td></tr>
+<tr><td>Traceability</td><td><strong>Direct:</strong> identified wholly with a cost unit/centre. <strong>Indirect:</strong> common, apportioned/absorbed = overhead</td><td>Direct material/labour/expenses = prime cost. Factory rent = indirect.</td></tr>
+<tr><td>Function</td><td>Production/factory, administration, selling &amp; distribution, research &amp; development</td><td>Admin may be treated as production overhead or separate — state policy; consistency matters.</td></tr>
+<tr><td>Behaviour with volume</td><td><strong>Fixed</strong> (total constant in relevant range; per unit falls), <strong>Variable</strong> (total ∝ volume; per unit constant), <strong>Semi-variable/mixed</strong> (fixed + variable), <strong>Step-fixed</strong> (constant in steps)</td><td>Rent fixed; raw material variable; telephone/power semi-variable; supervisor salary step. “Relevant range” and time period decide behaviour — in long run all costs are variable.</td></tr>
+<tr><td>Controllability</td><td>Controllable vs uncontrollable <em>by a given manager/level/time</em></td><td>Material usage controllable by foreman; allocated head-office rent is not. Same cost may be controllable higher up.</td></tr>
+<tr><td>Normality</td><td>Normal (recurring, in cost) vs abnormal (accident, strike, abnormal waste — charged to Costing P&amp;L, excluded from unit cost)</td><td>Abnormal loss/gain, idle time abnormal, fines excluded from production cost.</td></tr>
+<tr><td>Decision relevance</td><td><strong>Relevant</strong> (future, differs between alternatives), <strong>irrelevant</strong>, <strong>sunk</strong> (already incurred, irrelevant), <strong>opportunity</strong> (benefit forgone), <strong>incremental/differential</strong> (change from decision), <strong>marginal</strong> (one extra unit), <strong>avoidable/unavoidable</strong>, <strong>imputed/notional</strong> (interest on own capital, rent of own building — in cost accounts only), <strong>out-of-pocket</strong> (cash outflow), <strong>replacement</strong>, <strong>committed</strong> (past decision locks future), <strong>discretionary</strong> (advertising, R&amp;D)</td><td>Depreciation of existing machine is usually sunk/irrelevant in make-or-buy; rent forgone is opportunity cost and relevant though no cash entry.</td></tr>
+<tr><td>Time</td><td>Historical/actual, predetermined/standard, estimated</td><td>Standard costing compares actual with predetermined.</td></tr>
+<tr><td>Product vs period</td><td><strong>Product cost</strong> (inventoriable: direct material/labour, production overhead) vs <strong>period cost</strong> (charged to period: selling, most admin, interest)</td><td>Under marginal costing, fixed production overhead is period cost; under absorption, product cost.</td></tr>
+<tr><td>Capacity</td><td>Idle capacity cost, shutdown cost</td><td>Cost of unused capacity should not inflate unit cost of output.</td></tr>
+</table>
+<ul>
+<li><strong>Conversion cost</strong> = direct labour + production overhead (cost to convert material into finished product). <strong>Prime cost</strong> = direct material + direct labour + direct expenses. <strong>Factory cost</strong> = prime + factory overhead. Do not confuse conversion with prime: prime includes material, conversion excludes it.</li>
+<li><strong>Relevant cost rule:</strong> include only future cash flows that differ between alternatives, plus opportunity costs; exclude sunk costs, book depreciation on existing assets (unless tax/cash effect given), and allocated common fixed costs that do not change.</li>
+</ul>
+
+<h3>3. Cost sheet / statement of cost and profit</h3>
+<p class="formula"><strong>Material consumed</strong> = Opening stock of raw material + Purchases + Carriage/freight inward + Octroi/customs − Returns outward − Closing stock of raw material − Scrap/wastage sold (if credited to material) − Material transferred out.</p>
+<table>
+<tr><th>Stage</th><th>Computation</th></tr>
+<tr><td>Prime cost</td><td>Direct material consumed + Direct labour (wages) + Direct/chargeable expenses (royalty per unit, hire of special plant, subcontract)</td></tr>
+<tr><td>Works/factory/production cost</td><td>Prime cost + Factory overhead (indirect material/labour/expenses, factory rent, power, depreciation, repairs) + Opening WIP − Closing WIP; less scrap/by-product credit where applicable</td></tr>
+<tr><td>Cost of production</td><td>Works cost + Administration overhead (if charged to production) ; <em>cost per unit = cost of production ÷ units produced</em></td></tr>
+<tr><td>Cost of goods sold (COGS)</td><td>Cost of production + Opening finished goods − Closing finished goods</td></tr>
+<tr><td>Cost of sales / total cost</td><td>COGS + Selling &amp; distribution overhead (+ admin if not already included)</td></tr>
+<tr><td>Profit / Sales</td><td>Sales − Cost of sales = Profit (or loss). If profit is % on cost, Sales = Cost × (1+% ); if % on sales, Profit = Sales × % and Cost = Sales × (1−%).</td></tr>
+</table>
+<ul>
+<li><strong>Stock adjustment logic:</strong> opening stock adds (cost brought in), closing stock deducts (cost carried forward) — for raw material, WIP and finished goods alike. Reversing this is the commonest cost-sheet error.</li>
+<li><strong>Excluded from cost sheet</strong> (purely financial): income tax, dividends, interest on loans/capital (generally), donations, goodwill written off, preliminary expenses, profit/loss on sale of assets/investments, abnormal losses, penalties, transfer to reserves, rent received/interest received. <strong>Included:</strong> depreciation, factory insurance, provident fund, welfare, power, repairs, bad debts arising in normal selling activity are usually selling overhead (policy varies — note it).</li>
+<li><strong>Imputed items</strong> (interest on own capital, rent of own premises, salary of proprietor) may be included in cost accounts for comparison/pricing though absent in financial accounts — a cause of reconciliation difference.</li>
+<li><strong>Reconciliation (cost vs financial profit):</strong> adjust for financial-only items, imputed items, under/over-absorption, and differing stock/depreciation valuation.</li>
+<li><strong>Tender/quotation:</strong> estimate material/labour directly, overheads by past %/rate, add profit; adjust for stated price/wage changes.</li>
+</ul>
+<p><strong>Mini-example:</strong> Material consumed ₹2,00,000; direct wages ₹1,20,000; direct expenses ₹10,000 → Prime ₹3,30,000. Factory overhead ₹90,000; opening WIP ₹20,000; closing WIP ₹40,000 → Works cost ₹4,00,000. Admin ₹40,000 → Cost of production ₹4,40,000 for 8,800 units = ₹50/unit. Opening FG ₹30,000; closing FG ₹70,000 → COGS ₹4,00,000. Selling overhead ₹50,000 → Cost of sales ₹4,50,000. Sales ₹5,40,000 → Profit ₹90,000 = 20% on cost, 16.67% on sales.</p>
+<p class="trap"><strong>Traps:</strong> (1) Carriage <em>inward</em> is part of material cost; carriage <em>outward</em> is selling/distribution. (2) Royalty based on production = direct expense; royalty based on sales = selling expense. (3) Profit % base: 25% on cost = 20% on sales; 25% on sales = 33⅓% on cost. (4) Scrap of direct material reduces material/works cost; sale of by-product treatment depends on method (Section 7).</p>
+
+<h3>4. Material control: EOQ, stock levels, pricing of issues</h3>
+<p><strong>Objectives:</strong> right quality/quantity/price/time, minimum stock investment, no stock-out/overstocking/wastage. Tools: purchase requisition/order, goods received note, inspection, bin card (quantity, at store) vs stores ledger (quantity + value), perpetual inventory, ABC/VED/FSN, EOQ/levels, JIT.</p>
+<h4>EOQ — Economic Order Quantity</h4>
+<p class="formula"><strong>EOQ = √(2 × A × O ÷ C)</strong>, where A = annual demand/consumption (units), O = ordering cost per order (fixed cost of placing/receiving one order), C = carrying/holding cost per unit per year (interest, insurance, storage, obsolescence; if given as % of price, C = % × price per unit). At EOQ, annual ordering cost = annual carrying cost, and total of the two is minimum.</p>
+<ul>
+<li>Number of orders per year = A ÷ EOQ. Time between orders = 12 months ÷ number of orders (or 365 ÷ orders). Annual ordering cost = (A÷Q) × O. Annual carrying cost = (Q÷2) × C (average inventory = Q/2, assuming uniform use, ignoring safety stock; add safety stock × C if safety stock held). Total relevant cost = ordering + carrying (+ purchase cost A×price if comparing quantity discounts).</li>
+<li><strong>Quantity discount:</strong> compute total cost (purchase + ordering + carrying) at EOQ for each price slab and at each discount breakpoint quantity; choose lowest total. EOQ formula alone ignores price breaks.</li>
+<li><strong>Assumptions:</strong> constant known demand/lead time/price, no stock-outs — hence safety stock in practice.</li>
+</ul>
+<p><strong>Mini-example:</strong> A = 10,000 units, O = ₹200/order, price ₹50, carrying 10% → C = ₹5. EOQ = √(2×10,000×200÷5) = √8,00,000 ≈ 894 units. Orders ≈ 11.18/year. Ordering cost ≈ carrying cost ≈ ₹2,236 each. If order quantity doubles, ordering cost halves but carrying doubles — total rises.</p>
+<h4>Stock levels</h4>
+<table>
+<tr><th>Level</th><th>Formula</th><th>Meaning</th></tr>
+<tr><td>Re-order level (ROL)</td><td>Maximum consumption × Maximum re-order (lead) period</td><td>Point at which fresh order is placed so stock lasts till delivery even in worst case.</td></tr>
+<tr><td>Minimum level / safety stock</td><td>ROL − (Average consumption × Average lead period)</td><td>Buffer below which stock should not fall; avoids stock-out.</td></tr>
+<tr><td>Maximum level</td><td>ROL + Re-order quantity − (Minimum consumption × Minimum lead period)</td><td>Ceiling to avoid over-investment/obsolescence.</td></tr>
+<tr><td>Average stock level</td><td>(Minimum + Maximum) ÷ 2 &nbsp;or&nbsp; Minimum + ½ × Re-order quantity</td><td>For working-capital/carrying-cost estimates.</td></tr>
+<tr><td>Danger level</td><td>Average consumption × Lead time for emergency purchase</td><td>Below this, urgent/emergency action; production may stop.</td></tr>
+<tr><td>Re-order quantity</td><td>Usually EOQ</td><td>Quantity ordered each time.</td></tr>
+</table>
+<p><strong>Mini-example:</strong> Consumption: max 300, avg 200, min 100 units/week; lead time max 6, avg 4, min 2 weeks; ROQ 1,500. ROL = 300×6 = 1,800. Minimum = 1,800 − 200×4 = 1,000. Maximum = 1,800+1,500 − 100×2 = 3,100. Average = (1,000+3,100)/2 = 2,050.</p>
+<ul>
+<li><strong>ABC analysis:</strong> by annual consumption value — A (few items, ~70–80% value, tight control), B moderate, C (many items, small value, loose). <strong>VED</strong> Vital/Essential/Desirable (criticality); <strong>FSN</strong> Fast/Slow/Non-moving; <strong>HML</strong> price; <strong>SDE</strong> procurement difficulty.</li>
+<li><strong>Material losses:</strong> <em>normal wastage</em> borne by good output; <em>abnormal wastage</em> to Costing P&amp;L. <em>Scrap</em> = small-value residue; <em>spoilage</em> = sold as seconds/discarded; <em>defectives</em> = rectifiable by rework.</li>
+</ul>
+<h4>Pricing of material issues</h4>
+<table>
+<tr><th>Method</th><th>Rule</th><th>Effect / note</th></tr>
+<tr><td>FIFO</td><td>Oldest lot issued first, at its price; closing stock at latest prices</td><td>Logical for perishables; in rising prices, issue cost low → profit high, closing stock near current price.</td></tr>
+<tr><td>LIFO</td><td>Latest lot issued first; closing stock at oldest prices</td><td>Issue cost near current price; in rising prices profit low, closing stock understated. Not permitted for financial reporting under Ind AS 2/AS 2 (only FIFO/weighted average), but asked conceptually in costing.</td></tr>
+<tr><td>Weighted average</td><td>Total value ÷ total quantity after each receipt (perpetual) or at period end (periodic/simple average uses only prices, ignoring quantities)</td><td>Smooths price fluctuations; widely used.</td></tr>
+<tr><td>Standard price</td><td>Issues at predetermined standard; difference = material price variance</td><td>Simplifies, aids control; standard must be revised if prices move much.</td></tr>
+<tr><td>Replacement/market price</td><td>Issues at current market price on issue date</td><td>Reflects current cost for pricing decisions; creates profit/loss on stock holding.</td></tr>
+<tr><td>Specific identification; HIFO; base stock</td><td>Actual lot cost (special items); highest-in-first-out; fixed base quantity at old price, excess by FIFO/LIFO</td><td>Base stock is a variant, not a separate physical stock.</td></tr>
+</table>
+<p><strong>Material turnover</strong> = Material consumed ÷ Average material stock; days held = 365 ÷ turnover.</p>
+<p class="trap"><strong>Traps:</strong> EOQ uses <em>annual</em> demand and <em>per-unit-per-year</em> carrying cost — convert monthly figures. Ordering cost is per order, not per unit. Purchase price enters EOQ only through carrying cost % or discount comparison. ROL uses maximum×maximum; minimum level subtracts average×average.</p>
+
+<h3>5. Labour: remuneration, incentives, idle time, turnover</h3>
+<ul>
+<li><strong>Direct labour cost</strong> includes wages, dearness allowance, bonus, employer PF/ESI contribution, welfare — total cost to employer, not just take-home. <strong>Time-keeping</strong> records attendance (clock card); <strong>time-booking</strong> records time spent on each job (job card). Difference = idle time.</li>
+<li><strong>Idle time</strong> = time paid for but not worked on production. <em>Normal</em> (set-up, waiting for instructions/material in normal course, machine breakdown normal) — charged to factory overhead or inflated wage rate. <em>Abnormal</em> (strike, power failure, major breakdown) — charged to Costing P&amp;L. <strong>Overtime premium</strong>: if due to customer urgency, charge to that job; if general pressure, factory overhead; if abnormal, Costing P&amp;L. Normal overtime wages at basic rate follow the work done.</li>
+<li><strong>Labour turnover:</strong> <em>Separation</em> = Separations÷Average workers×100; <em>Replacement</em> = Replacements÷Average×100; <em>Flux</em> = (Separations+Accessions)÷Average×100. Compare preventive costs (welfare/wages) vs replacement costs (recruitment, training, lost productivity).</li>
+</ul>
+<table>
+<tr><th>System</th><th>How pay is fixed</th><th>Key feature</th></tr>
+<tr><td>Time rate</td><td>Hours worked × rate/hour</td><td>Simple, quality-friendly; no incentive for speed; needs supervision.</td></tr>
+<tr><td>Piece rate</td><td>Units produced × rate/unit</td><td>Incentive for quantity; quality may suffer; no pay for idle time.</td></tr>
+<tr><td>Taylor differential piece rate</td><td>Low piece rate below standard output, high piece rate at/above standard (all units at that rate)</td><td>Strong incentive, harsh on inefficient; no guaranteed time wage.</td></tr>
+<tr><td>Merrick differential</td><td>Three rates: normal up to 83% efficiency, +10% at 83–100%, +20% above 100%</td><td>Softer version of Taylor.</td></tr>
+<tr><td>Gantt task &amp; bonus</td><td>Time wage guaranteed; bonus (e.g. 20% of time wages) if standard task completed in standard time; beyond that piece rate</td><td>Combines security + incentive.</td></tr>
+<tr><td>Emerson efficiency</td><td>Time wage + bonus % rising with efficiency (bonus starts ~66.67% efficiency, 20% bonus at 100%)</td><td>Graduated bonus.</td></tr>
+<tr><td>Halsey premium</td><td>Earnings = Time taken×Rate + 50% × Time saved × Rate</td><td>Worker shares half the saving; guaranteed time wage.</td></tr>
+<tr><td>Halsey-Weir</td><td>As Halsey but bonus 30% of time saved</td><td>—</td></tr>
+<tr><td>Rowan premium</td><td>Earnings = Time taken×Rate + (Time saved ÷ Standard time) × Time taken × Rate</td><td>Bonus % = time saved %; protects employer against loose standards; bonus cannot exceed time wages.</td></tr>
+<tr><td>Group bonus / profit sharing / co-partnership</td><td>Bonus to team; share of profit; shares to employees</td><td>Teamwork where individual output not measurable.</td></tr>
+</table>
+<p class="formula"><strong>Time saved = Standard time − Time taken.</strong> Halsey bonus = ½ × Time saved × Rate. Rowan bonus = (Time saved ÷ Standard time) × Time taken × Rate. Effective hourly rate = Total earnings ÷ Time taken.</p>
+<p><strong>Mini-example:</strong> Standard 10 hrs, taken 8 hrs, rate ₹100/hr. Time saved 2 hrs. Halsey: 800 + ½×2×100 = ₹900 (₹112.50/hr). Rowan: 800 + (2/10)×8×100 = 800+160 = ₹960 (₹120/hr). Rowan pays more when time saved is less than half standard time; Halsey pays more when saving exceeds 50% — a favourite comparison trap. At exactly 50% saved, both bonuses are equal.</p>
+
+<h3>6. Overheads: allocation, apportionment, absorption, ABC</h3>
+<p><strong>Overhead</strong> = indirect material + indirect labour + indirect expenses. Classified by function (factory/admin/selling-distribution), behaviour (fixed/variable/semi-variable), and element. <strong>Allocation</strong> = charging whole item to one centre (dedicated machine depreciation to that centre). <strong>Apportionment</strong> = sharing common item over centres on a suitable base. <strong>Absorption</strong> = charging overhead to cost units/jobs using a rate. <strong>Re-apportionment</strong> = distributing service-centre costs to production centres.</p>
+<table>
+<tr><th>Overhead item</th><th>Usual apportionment base</th></tr>
+<tr><td>Rent, rates, building insurance, depreciation of building, heating/lighting (area-based), repairs to building</td><td>Floor area occupied</td></tr>
+<tr><td>Lighting, heating</td><td>Area, number of light points, volume</td></tr>
+<tr><td>Power</td><td>HP of machines × hours, kWh, machine hours</td></tr>
+<tr><td>Depreciation/insurance of plant, repairs to plant</td><td>Capital value of plant</td></tr>
+<tr><td>Supervision, welfare, canteen, personnel, ESI/PF admin, time-keeping</td><td>Number of employees / direct wages</td></tr>
+<tr><td>Stores overhead</td><td>Value/weight/number of material requisitions</td></tr>
+<tr><td>Material handling</td><td>Weight/value of material</td></tr>
+<tr><td>Internal transport</td><td>Tonne-km / truck hours</td></tr>
+<tr><td>General factory overhead</td><td>Direct labour hours / machine hours</td></tr>
+</table>
+<ul>
+<li><strong>Service-centre re-apportionment:</strong> <em>direct</em> (ignore mutual services), <em>step-ladder</em> (close one by one, no back-charge), <em>repeated distribution</em>, <em>simultaneous equations</em> (most accurate, mutual services — exam favourite), trial and error.</li>
+<li><strong>Absorption rates:</strong> % of direct material cost; % of direct wages; % of prime cost; direct labour hour rate; machine hour rate; rate per unit; combined/composite machine hour rate (machine expenses + operator wages). Labour-hour suits labour-intensive work; machine-hour suits machine-intensive work; % methods are crude when material/wage rates vary.</li>
+</ul>
+<p class="formula"><strong>Overhead absorption rate (OAR) = Budgeted/estimated overhead ÷ Budgeted base</strong> (hours/units/wages). <strong>Overhead absorbed = Actual base × OAR.</strong> Predetermined rate (budget before period) enables prompt job costing; actual rate known only at period end and fluctuates seasonally.</p>
+<p class="formula"><strong>Machine hour rate (MHR)</strong> = (Standing charges for period + Machine/running expenses) ÷ Effective machine hours. Standing charges: rent share, insurance, lighting, supervision, depreciation? — conventions vary: depreciation often treated as running expense per hour = (Cost − Scrap) ÷ Life hours; power = units/hour × rate; repairs, steam, consumables per hour. Effective hours = total hours − idle/set-up/maintenance time. Composite MHR includes operator wages.</p>
+<ul>
+<li><strong>Under-absorption</strong> (absorbed &lt; actual) understates cost/overstates profit; over-absorption reverse. Treatment: Costing P&amp;L if small/abnormal; supplementary rate (amount ÷ base) to jobs/WIP/FG/COGS if large/normal; rarely carry forward.</li>
+<li><strong>Idle capacity:</strong> difference between installed/practical capacity and actual utilisation. Cost of abnormal idle capacity → Costing P&amp;L, not unit cost; normal idle capacity (set-up, maintenance) is part of overhead. Absorption on <em>normal capacity</em> prevents unit cost swinging with volume.</li>
+<li><strong>Admin overhead:</strong> % of works cost/sales or per unit. <strong>Selling/distribution:</strong> % of works cost/sales, per unit/order, tonne-km. Specific R&amp;D to product, else period cost.</li>
+</ul>
+<h4>Activity-Based Costing (ABC)</h4>
+<ul>
+<li>Logic: <em>products consume activities; activities consume resources.</em> Costs pooled by <strong>activity</strong> (set-up, inspection, order processing, material handling, engineering changes), each with a <strong>cost driver</strong> (number of set-ups, inspections, orders, moves). Rate per driver = Activity cost pool ÷ Total driver quantity; product charged by driver usage.</li>
+<li><strong>Steps:</strong> identify activities → assign resource costs to activity pools → choose drivers → compute driver rates → assign to products/customers.</li>
+<li><strong>Advantages:</strong> accurate profitability where overhead large/products diverse; exposes non-value-added activities. <strong>Limits:</strong> costly, subjective drivers.</li>
+<li>Traditional volume-based absorption over-costs high-volume simple products and under-costs low-volume complex products (cross-subsidisation). ABC corrects this. <strong>Mini-example:</strong> Set-up cost ₹10,00,000; Product A: 10 set-ups, 90,000 units; B: 90 set-ups, 10,000 units. ABC: A ₹1,00,000 (₹1.11/unit), B ₹9,00,000 (₹90/unit). Per-unit traditional rate ₹10/unit would grossly under-cost B.</li>
+</ul>
+
+<h3>7. Costing methods — choose by nature of production</h3>
+<table>
+<tr><th>Method</th><th>Used where</th><th>Cost unit / key feature</th></tr>
+<tr><td>Job costing</td><td>Distinct jobs to customer order: printing, repairs, furniture, shipbuilding (large job)</td><td>Each job; job cost card accumulates material/labour/overhead</td></tr>
+<tr><td>Batch costing</td><td>Identical units in batches: garments, components, biscuits, pharma</td><td>Batch; cost/unit = batch cost ÷ units in batch; EBQ</td></tr>
+<tr><td>Process costing</td><td>Continuous mass production, output passes processes: oil, chemicals, cement, textiles, food</td><td>Process/period; average cost/unit; normal/abnormal loss; equivalent units</td></tr>
+<tr><td>Contract costing</td><td>Large long-term construction: buildings, roads, bridges, dams</td><td>Contract; work certified, retention, profit on incomplete contracts</td></tr>
+<tr><td>Service/operating costing</td><td>Services: transport, power, hospital, hotel, canteen, water supply</td><td>Service unit (passenger-km, kWh, room-day); standing vs running charges</td></tr>
+<tr><td>Unit/single/output costing</td><td>Single product, continuous: mines, quarries, breweries, brick kilns</td><td>Per tonne/unit; cost sheet</td></tr>
+<tr><td>Multiple/composite costing</td><td>Complex product with many components: cars, aircraft, electronics</td><td>Component costing + assembly</td></tr>
+<tr><td>Operation costing</td><td>Repetitive operations, batches of similar products (variant of process/batch)</td><td>Per operation</td></tr>
+</table>
+<p><strong>Techniques</strong> (overlay on methods): marginal costing, absorption costing, standard costing, uniform costing (same principles by firms in an industry for comparison), historical costing. Do not mix “method” (how cost collected) with “technique” (how cost treated/compared).</p>
+
+<h4>7.1 Job and batch costing</h4>
+<ul>
+<li><strong>Job cost card</strong> accumulates direct material/labour/expenses + absorbed factory overhead (+ admin/selling/profit for quotation). WIP = incomplete jobs. Normal spoilage/rectification to job; abnormal to Costing P&amp;L; scrap credited.</li>
+<li><strong>Batch costing:</strong> batch is cost unit; identical units. <strong>Economic Batch Quantity EBQ = √(2 × A × S ÷ C)</strong> where A = annual demand, S = set-up cost per batch, C = carrying cost per unit per year — same structure as EOQ, balancing set-up cost vs inventory carrying cost. If production and consumption simultaneous, adjust for production rate: EBQ = √[2AS ÷ (C × (1 − d/p))] where d = demand rate, p = production rate.</li>
+</ul>
+
+<h4>7.2 Process costing</h4>
+<ul>
+<li>Output of one process = input of next, at cost or cost-plus. Inter-process profit needs <strong>stock reserve</strong> for unrealised profit in closing stock: Reserve = Closing stock × Profit ÷ Transfer price.</li>
+<li><strong>Normal loss</strong> = unavoidable process loss (evaporation, shrinkage) estimated % of input. Its cost (net of scrap value) borne by good output: <strong>Cost per unit = (Total process cost − Scrap value of normal loss) ÷ (Input units − Normal loss units)</strong>.</li>
+<li><strong>Abnormal loss</strong> = actual loss &gt; normal (accident, negligence). Valued at normal cost per unit, transferred to Abnormal Loss A/c, scrap realised credited, net charged to Costing P&amp;L. <strong>Abnormal gain/effectiveness</strong> = actual loss &lt; normal; valued at normal cost/unit, credited to Costing P&amp;L after adjusting scrap forgone (scrap that would have been sold on normal loss units now not available).</li>
+</ul>
+<p class="formula"><strong>Abnormal loss units = Input − Normal loss − Actual output</strong> (if positive). <strong>Abnormal gain units = Actual output − (Input − Normal loss)</strong> (if positive). Both valued at normal cost per unit computed above.</p>
+<p><strong>Mini-example:</strong> Input 1,000 units, process cost ₹95,000, normal loss 5% (50 units) scrap ₹10/unit, actual output 920. Normal cost/unit = (95,000 − 500) ÷ 950 = ₹99.47. Abnormal loss = 1,000−50−920 = 30 units × ₹99.47 = ₹2,984; less scrap 30×10 = ₹300 → net ₹2,684 to Costing P&amp;L. Output transferred = 920 × ₹99.47 = ₹91,516.</p>
+<ul>
+<li><strong>Equivalent units:</strong> convert part-complete WIP to fully-completed units by % completion, separately for material (often 100% at start) and conversion (labour+overhead, evenly). <strong>Cost/equivalent unit = Period cost ÷ Equivalent units.</strong></li>
+<li><strong>Weighted average:</strong> opening WIP merged with current cost. <strong>FIFO:</strong> only work done <em>this period</em> counts (opening WIP × % remaining + started &amp; completed + closing equivalent); better current control.</li>
+<li><strong>Joint products</strong> = two or more products of significant value produced simultaneously from same process/input, inseparable till <strong>split-off point</strong>. <strong>By-product</strong> = incidental product of relatively small value. <strong>Co-products</strong> ≈ joint products of similar importance. Costs before split-off = joint/common costs; after split-off = separable/further processing costs.</li>
+<li><strong>Joint-cost apportionment:</strong> physical units; sales value at split-off; NRV (final sales − separable costs); constant gross-margin %; survey/technical. For <em>decisions</em> (sell vs process further) joint cost is sunk — compare incremental revenue vs separable cost only.</li>
+<li><strong>By-product accounting:</strong> (a) credit net realisable value/sales proceeds to main product process cost (reduces main product cost); (b) treat as other income in Costing P&amp;L; (c) apportion joint cost like joint product if value becomes significant; (d) replacement cost method (by-product used internally). If by-product needs further processing, credit = sales value − further processing/selling costs.</li>
+</ul>
+<p class="trap"><strong>Trap:</strong> Normal loss scrap reduces process cost; abnormal loss scrap reduces abnormal loss charge — never credit both to process. Abnormal gain: debit Process, credit Abnormal Gain; then scrap forgone debited to Abnormal Gain, credited to Normal Loss/process scrap. Further-processing decision ignores joint cost.</p>
+
+<h4>7.3 Contract costing</h4>
+<ul>
+<li>Each contract separate account; site expenses direct; plant sent to site charged at cost less depreciation/return value; material from stores/suppliers, material returned/transferred credited; subcontractor cost, architect fees direct; head-office overhead apportioned. <strong>Work-in-progress</strong> = cost to date + profit taken − cash received (or value of work certified + cost of uncertified − cash received, presentation varies).</li>
+<li><strong>Work certified</strong> = value of work approved by architect/engineer (at contract price proportion). <strong>Work uncertified</strong> = work done but not yet certified, valued at cost. <strong>Retention money</strong> = % of certified value withheld by contractee till completion/defect period as security. Cash received = Work certified − Retention (usually % given).</li>
+<li><strong>Escalation clause:</strong> price adjusted for material/labour rises beyond limit. <strong>Cost-plus:</strong> actual cost + agreed % (uncertain cost; needs cost control). <strong>Target price:</strong> savings/overruns shared.</li>
+<li><strong>Profit on incomplete contracts</strong> — prudence: do not take full notional profit till completion because future costs/risks unknown.</li>
+</ul>
+<table>
+<tr><th>Stage of completion</th><th>Profit to transfer to Costing P&amp;L</th></tr>
+<tr><td>Less than 25% (work certified &lt; ¼ contract price)</td><td>Nil — WIP at cost</td></tr>
+<tr><td>25% to 50%</td><td>⅓ × Notional profit × (Cash received ÷ Work certified)</td></tr>
+<tr><td>50% or more (but not near completion)</td><td>⅔ × Notional profit × (Cash received ÷ Work certified)</td></tr>
+<tr><td>Near completion (e.g. 90%+)</td><td>Estimated total profit × (Work certified ÷ Contract price) &nbsp;or&nbsp; × (Cost to date ÷ Estimated total cost) &nbsp;or&nbsp; × (Cash received ÷ Contract price) — as specified</td></tr>
+</table>
+<p class="formula"><strong>Notional profit = Value of work certified + Cost of work uncertified − Cost of work to date.</strong> If notional result is a loss, transfer <em>entire</em> loss to Costing P&amp;L immediately (prudence), regardless of stage. Balance of notional profit not taken = reserve in WIP.</p>
+<p><strong>Mini-example:</strong> Contract price ₹50 lakh; work certified ₹30 lakh (60%); cost to date ₹26 lakh including uncertified work cost ₹2 lakh; cash received 90% of certified = ₹27 lakh. Notional profit = 30+2−26 = ₹6 lakh. Profit taken = ⅔ × 6 × 27/30 = ₹3.6 lakh. Reserve = ₹2.4 lakh.</p>
+
+<h4>7.4 Service / operating costing</h4>
+<ul>
+<li>Costs grouped as <strong>standing charges</strong> (fixed: insurance, licence, garage rent, driver salary fixed part, depreciation on time basis), <strong>running/operating charges</strong> (fuel, tyres, oil, repairs varying with km), and <strong>maintenance charges</strong> (repairs, overhaul — semi-variable). Total ÷ service units = cost per unit.</li>
+<li><strong>Transport:</strong> cost per passenger-km = Total cost ÷ (Passengers × km) adjusting for capacity utilisation/empty running; cost per tonne-km similarly. Absolute tonne-km (each leg separately) vs commercial tonne-km (average load × total distance) — absolute is more accurate. <strong>Power:</strong> cost per kWh. <strong>Hotel:</strong> cost per room-day (occupied room-days). <strong>Hospital:</strong> cost per patient-day/bed-day. <strong>Canteen:</strong> cost per meal. <strong>Boiler house:</strong> cost per kg of steam.</li>
+</ul>
+
+<h3>8. Marginal costing and CVP (cost-volume-profit) analysis</h3>
+<p><strong>Marginal costing</strong> = ascertaining marginal/variable cost and effect on profit of changes in volume/type of output. Only variable costs charged to products; fixed costs treated as period cost, written off against total contribution. <strong>Absorption costing</strong> charges fixed production overhead to units too. Marginal costing is a decision technique, not a separate method of collecting cost.</p>
+<p class="formula"><strong>Contribution = Sales − Variable (marginal) cost</strong> = Fixed cost + Profit. <strong>Contribution per unit = Selling price − Variable cost per unit.</strong> Profit = Total contribution − Fixed cost.</p>
+<table>
+<tr><th>Formula</th><th>Expression / interpretation</th></tr>
+<tr><td>P/V ratio (profit-volume / contribution ratio)</td><td><strong>Contribution ÷ Sales × 100</strong> = (Change in profit ÷ Change in sales) × 100 (fixed cost constant). Higher P/V = more profitable per rupee of sales, faster profit growth beyond BEP.</td></tr>
+<tr><td>Break-even point (units)</td><td><strong>Fixed cost ÷ Contribution per unit</strong></td></tr>
+<tr><td>Break-even sales (₹)</td><td><strong>Fixed cost ÷ P/V ratio</strong> = BEP units × Price</td></tr>
+<tr><td>Margin of safety (MOS)</td><td>Actual sales − BEP sales (₹ or units). <strong>MOS % = MOS ÷ Actual sales × 100 = Profit ÷ Contribution × 100.</strong> Higher MOS = safer.</td></tr>
+<tr><td>Profit from MOS</td><td><strong>Profit = MOS (₹) × P/V ratio</strong></td></tr>
+<tr><td>Sales for target profit</td><td>Units = (Fixed cost + Target profit) ÷ Contribution per unit; ₹ = (FC + Target profit) ÷ P/V ratio</td></tr>
+<tr><td>Cash break-even</td><td>(Fixed cost − Non-cash fixed cost like depreciation) ÷ Contribution per unit</td></tr>
+<tr><td>Composite/multi-product BEP</td><td>Total fixed cost ÷ Weighted average P/V ratio (weights = sales mix) for ₹; or ÷ weighted contribution/unit for units at given mix</td></tr>
+<tr><td>Angle of incidence</td><td>Angle between sales line and total cost line at BEP in break-even chart; larger angle = higher P/V, profit rises faster after BEP.</td></tr>
+<tr><td>Limiting/key factor</td><td>Scarce resource (material, labour hours, machine hours, sales demand). Rank products by <strong>contribution per unit of limiting factor</strong> = Contribution/unit ÷ Limiting factor consumed/unit.</td></tr>
+</table>
+<p><strong>Break-even chart:</strong> sales and total-cost lines intersect at BEP; gap beyond = profit, before = loss. <strong>P/V chart:</strong> profit vs volume, crosses zero at BEP, slope = P/V ratio, loss intercept = fixed cost.</p>
+<p><strong>Mini-example:</strong> Price ₹200, variable cost ₹120, fixed cost ₹4,00,000, sales 8,000 units. Contribution/unit ₹80; P/V = 40%. BEP = 4,00,000÷80 = 5,000 units = ₹10,00,000. MOS = 3,000 units = ₹6,00,000 (37.5%). Profit = 8,000×80 − 4,00,000 = ₹2,40,000; check MOS×P/V = 6,00,000×40% = ₹2,40,000. Sales for profit ₹3,20,000: (4,00,000+3,20,000)÷0.40 = ₹18,00,000 = 9,000 units.</p>
+<ul>
+<li><strong>CVP assumptions:</strong> fixed/variable split, constant price/variable cost/mix in relevant range, production = sales, unchanged efficiency. Approximation only.</li>
+<li><strong>Effect changes:</strong> Price ↑ → contribution &amp; P/V ↑, BEP ↓. Variable cost ↑ → opposite. Fixed cost ↑ → BEP ↑, P/V unchanged. Sales mix shift to high P/V product → composite P/V ↑, BEP ↓. Volume ↑ alone does not change BEP/P/V, only MOS/profit.</li>
+<li><strong>Key/limiting factor decisions:</strong> product mix, make-or-buy when capacity scarce, accepting order — maximise contribution per scarce unit, not per product unit or P/V alone (P/V ranks correctly only when sales value is limiting factor).</li>
+</ul>
+<h4>Marginal vs absorption costing — profit difference</h4>
+<table>
+<tr><th>Point</th><th>Marginal</th><th>Absorption</th></tr>
+<tr><td>Fixed production overhead</td><td>Period cost, charged in full to period</td><td>Product cost, absorbed per unit into stock</td></tr>
+<tr><td>Stock valuation</td><td>Variable cost only (lower)</td><td>Variable + fixed overhead (higher)</td></tr>
+<tr><td>Profit depends on</td><td>Sales volume only</td><td>Sales <em>and</em> production volume (stock change)</td></tr>
+<tr><td>Use</td><td>Decisions, CVP, pricing in short run</td><td>Financial reporting, long-run pricing, stock valuation</td></tr>
+</table>
+<p class="formula"><strong>Reconciliation:</strong> Absorption profit − Marginal profit = Fixed overhead in closing stock − Fixed overhead in opening stock = (Closing units − Opening units) × Fixed overhead absorption rate per unit. If production &gt; sales (stock rises), absorption profit &gt; marginal profit. If sales &gt; production (stock falls), absorption profit &lt; marginal profit. If production = sales, profits equal.</p>
+<p><strong>Mini-example:</strong> Fixed overhead rate ₹10/unit; opening stock 1,000, closing 1,600 → absorption profit exceeds marginal by 600×10 = ₹6,000 (fixed cost deferred in stock). Under/over-absorption adjustment may also be needed if actual production differs from budgeted.</p>
+<p class="trap"><strong>Traps:</strong> Contribution is not profit (fixed cost still to deduct) and not gross profit under absorption (which deducts fixed production overhead but not fixed selling/admin). Semi-variable costs must be split first (high-low method: variable/unit = (Cost at high volume − Cost at low volume) ÷ (High volume − Low volume); fixed = total − variable×volume; also scatter graph, least squares, inspection/account analysis).</p>
+
+<h3>9. Short-term decisions: relevant costing in action</h3>
+<table>
+<tr><th>Decision</th><th>Rule</th></tr>
+<tr><td>Make or buy</td><td>Compare buy price vs <em>relevant</em> make cost: variable cost + avoidable fixed cost + opportunity cost of capacity. If idle capacity, fixed cost usually irrelevant → make if variable cost &lt; buy price. If capacity scarce/full, add contribution forgone from displaced product. Also consider quality, reliability, secrecy, supplier dependence, long-run capacity.</td></tr>
+<tr><td>Special/export order</td><td>Accept if price &gt; incremental/variable cost (+ any extra fixed cost, opportunity cost) and spare capacity exists, without harming regular market/price structure. Contribution positive = profit rises.</td></tr>
+<tr><td>Product mix / limiting factor</td><td>Rank by contribution per limiting-factor unit; produce in rank order till factor exhausted, respecting minimum/maximum demand.</td></tr>
+<tr><td>Drop/retain product or department</td><td>Drop only if contribution lost &lt; avoidable fixed cost saved (+ benefit of freed capacity). Allocated common fixed cost that continues is irrelevant; a product showing “loss” after allocation may still contribute.</td></tr>
+<tr><td>Shutdown / continue</td><td>Compare loss on continuing vs shutdown costs (unavoidable fixed cost, maintenance, restart cost) net of contribution. <strong>Shutdown point:</strong> price/contribution just covers avoidable fixed cost. Temporary shutdown if contribution &lt; avoidable fixed cost of operating.</td></tr>
+<tr><td>Sell or process further</td><td>Process further if incremental revenue &gt; separable/further processing cost. Joint cost irrelevant.</td></tr>
+<tr><td>Replace equipment</td><td>Compare future operating cash costs/savings, disposal value of old (relevant), purchase cost of new; book value/depreciation of old is sunk except tax effect if given.</td></tr>
+<tr><td>Pricing</td><td>Short run floor = marginal/relevant cost (with spare capacity); long run must cover total cost + return. Penetration, skimming, cost-plus, target-return, going-rate, tender pricing variants.</td></tr>
+</table>
+<p><strong>Mini-example (make-or-buy):</strong> Component buy price ₹90. Make: variable cost ₹70, avoidable fixed ₹5/unit, allocated fixed ₹20/unit (continues either way). Relevant make cost = ₹75 &lt; ₹90 → make, saving ₹15/unit. If making displaces another product contributing ₹25/unit of same capacity, relevant cost = 70+5+25 = ₹100 &gt; ₹90 → buy.</p>
+<ul>
+<li><strong>Opportunity cost</strong> arises only for scarce resources with alternative use; idle resource = nil.</li>
+<li><strong>Cost ratios for control:</strong> Material cost % = Material cost ÷ Sales (or cost of production); Labour cost %; Overhead %; each element as % of total cost/sales compared with standard/past/industry. <strong>Efficiency ratio</strong> = Standard hours for actual output ÷ Actual hours × 100. <strong>Capacity ratio</strong> = Actual hours ÷ Budgeted hours × 100. <strong>Activity/volume ratio</strong> = Standard hours for actual output ÷ Budgeted hours × 100 = Efficiency × Capacity ÷ 100. <strong>Capital turnover, stock turnover, debtor days</strong> link costing to working capital.</li>
+</ul>
+
+<h3>10. Transfer pricing, target costing, life-cycle costing</h3>
+<h4>Transfer pricing (between divisions)</h4>
+<ul>
+<li><strong>Purposes:</strong> divisional performance, goal congruence, autonomy, tax/customs (multinationals).</li>
+<li><strong>Methods:</strong> market price (best with competitive market); cost-based (variable, full, cost-plus); negotiated; dual pricing (seller at market, buyer at marginal cost, difference to head office); two-part tariff (lump sum + variable cost/unit).</li>
+<li class="formula"><strong>General rule: Minimum transfer price = Incremental/outlay cost per unit + Opportunity cost per unit</strong> (contribution forgone on external sales displaced). With spare capacity, opportunity cost = 0 → minimum = variable cost. At full capacity, minimum = variable cost + external contribution forgone = external market price (if same product). <strong>Maximum</strong> = external purchase price available to buying division (net of savings). Transfer beneficial to company if minimum ≤ maximum.</li>
+<li>Full-cost/cost-plus transfer prices can cause sub-optimal decisions (buying division rejects profitable orders, selling division passes inefficiency). Marginal-cost pricing gives correct company decisions but selling division shows no profit — hence dual/two-part solutions.</li>
+</ul>
+<h4>Target costing</h4>
+<p class="formula"><strong>Target cost = Target selling price − Desired profit margin.</strong> Price set by market/competition first (price-led), profit required, cost derived — reverse of cost-plus. <strong>Cost gap = Estimated/attainable current cost − Target cost</strong>, closed by value engineering, design simplification, material substitution, supplier negotiation, process improvement — mainly at design stage before production begins.</p>
+<ul>
+<li>Market-driven, cross-functional, design-stage focus. <strong>Value engineering:</strong> required function at lowest cost; value = function ÷ cost.</li>
+</ul>
+<h4>Life-cycle costing (LCC) / total cost of ownership</h4>
+<ul>
+<li>Costs over entire product/asset life: research/design, acquisition/purchase, installation, operating, maintenance, training, energy, spares, downtime, disposal/decommissioning, less residual value; revenues over life too. Compare alternatives on total life-cycle cost (discounted NPV where time value relevant), not purchase price alone — cheap machine with high running cost may lose.</li>
+<li>Most life-cycle cost is <em>committed</em> at design (~80% quoted) though <em>incurred</em> later — hence design-stage target costing.</li>
+<li>Related: <strong>throughput accounting</strong> (Theory of Constraints): throughput = sales − totally variable material cost; maximise throughput per bottleneck hour. <strong>Value chain analysis:</strong> eliminate non-value-added activities stage by stage.</li>
+</ul>
+
+<h3>11. Standard costing and variance analysis</h3>
+<p><strong>Standard cost</strong> = predetermined cost of a unit under specified efficient conditions. <strong>Standard costing</strong> = setting standards, comparing actual, analysing variances, acting (management by exception — investigate significant variances). <strong>Budgetary control</strong> plans for departments/whole business for a period; standard costing controls per unit/product — complementary, both compare actual with predetermined.</p>
+<ul>
+<li><strong>Types of standards:</strong> <em>Ideal/perfect</em> (maximum efficiency, no waste — demotivating, rarely attainable); <em>Attainable/expected</em> (efficient but allows normal waste/idle — most used); <em>Basic</em> (long-term base for index comparison); <em>Current</em> (short-term, prevailing conditions); <em>Normal</em> (average over trade cycle). Standards set for material price/usage, labour rate/efficiency, overhead rate/volume, sales price/volume.</li>
+<li><strong>Advantages:</strong> control, pricing, appraisal, management by exception. <strong>Limits:</strong> costly, standards go outdated, variances show <em>what</em> not <em>why</em>, interdependent responsibilities, mainly repetitive production.</li>
+<li><strong>Variance sign convention used here:</strong> Cost variance = Standard cost − Actual cost. Positive = <strong>Favourable (F)</strong> (actual cost lower), Negative = <strong>Adverse/Unfavourable (A)</strong>. Sales/profit variances reverse: Actual − Budgeted; positive = F. Always label F/A; examiners penalise naked numbers.</li>
+<li><strong>Notation:</strong> SQ/SH = standard quantity/hours <em>for actual output</em>; AQ/AH = actual quantity/hours; SP/SR = standard price/rate; AP/AR = actual price/rate. Flex the standard to actual output first — comparing standard for budgeted output with actual cost mixes volume and efficiency.</li>
+</ul>
+<h4>Material variances</h4>
+<table>
+<tr><th>Variance</th><th>Formula</th><th>Causes / responsibility</th></tr>
+<tr><td>Material cost variance (MCV)</td><td>(SQ×SP) − (AQ×AP)</td><td>Total; = Price + Usage</td></tr>
+<tr><td>Material price variance (MPV)</td><td>AQ × (SP − AP)</td><td>Market price change, supplier, discount, freight, emergency purchase — purchase dept. If based on purchases quantity instead of usage, state it (price variance isolated at purchase).</td></tr>
+<tr><td>Material usage/quantity variance (MUV)</td><td>SP × (SQ − AQ)</td><td>Waste, scrap, quality, pilferage, machine setting — production. = Mix + Yield</td></tr>
+<tr><td>Material mix variance (MMV)</td><td>SP × (RSQ − AQ), where RSQ = Revised standard quantity = Total actual input × (Standard proportion of each material)</td><td>Substituting materials in different proportions (shortage, price).</td></tr>
+<tr><td>Material yield variance (MYV)</td><td>SP × (SQ − RSQ), equivalently (Actual yield − Standard yield from actual input) × Standard material cost per unit of output</td><td>Process efficiency, quality, loss beyond normal.</td></tr>
+</table>
+<h4>Labour variances</h4>
+<table>
+<tr><th>Variance</th><th>Formula</th><th>Note</th></tr>
+<tr><td>Labour cost variance (LCV)</td><td>(SH×SR) − (AH paid×AR)</td><td>= Rate + Efficiency (+ Idle, presentation varies)</td></tr>
+<tr><td>Labour rate variance (LRV)</td><td>AH paid × (SR − AR)</td><td>Wage revision, overtime premium, wrong grade mix.</td></tr>
+<tr><td>Labour efficiency variance (LEV)</td><td>SR × (SH − AH worked)</td><td>Productivity, training, supervision, material quality, machine breakdown.</td></tr>
+<tr><td>Idle time variance</td><td>Idle hours × SR — always Adverse</td><td>AH paid − AH worked. Separate so efficiency reflects worked time only.</td></tr>
+<tr><td>Labour mix/gang variance</td><td>SR × (RSH − AH worked); RSH = total actual hours in standard gang proportion</td><td>Using different grade mix.</td></tr>
+<tr><td>Labour yield/sub-efficiency variance</td><td>SR × (SH − RSH)</td><td>Output yield from hours worked. LEV = Mix + Yield.</td></tr>
+</table>
+<h4>Overhead variances</h4>
+<p>Standard overhead rate SR<sub>oh</sub> = Budgeted overhead ÷ Budgeted hours (or units). Absorbed overhead = SH × SR<sub>oh</sub>.</p>
+<table>
+<tr><th>Variance</th><th>Formula</th></tr>
+<tr><td>Variable overhead cost variance</td><td>(SH×SR) − Actual variable overhead = Expenditure + Efficiency</td></tr>
+<tr><td>VOH expenditure/spending</td><td>(AH×SR) − Actual VOH &nbsp;[budgeted VOH for actual hours − actual]</td></tr>
+<tr><td>VOH efficiency</td><td>SR × (SH − AH) — same hours logic as labour efficiency</td></tr>
+<tr><td>Fixed overhead cost variance</td><td>Absorbed FOH (SH×SR) − Actual FOH = Expenditure + Volume</td></tr>
+<tr><td>FOH expenditure/budget</td><td>Budgeted FOH − Actual FOH</td></tr>
+<tr><td>FOH volume</td><td>Absorbed − Budgeted = SR × (SH − Budgeted hours) = Capacity + Efficiency</td></tr>
+<tr><td>FOH capacity</td><td>SR × (AH − Budgeted hours) [= Calendar + Capacity usage]</td></tr>
+<tr><td>FOH efficiency</td><td>SR × (SH − AH)</td></tr>
+<tr><td>FOH calendar</td><td>(Actual working days − Budgeted days) × Budgeted FOH per day (or SR × hours difference due to days)</td></tr>
+</table>
+<p>Volume/capacity/efficiency variances arise only for <em>fixed</em> overhead absorption; variable overhead has no volume variance because budgeted VOH flexes with hours. Under marginal costing, fixed overhead variance is only expenditure (budgeted vs actual) — no absorption, no volume variance.</p>
+<h4>Sales variances</h4>
+<table>
+<tr><th>Variance</th><th>Value approach</th><th>Profit/margin approach</th></tr>
+<tr><td>Sales value / profit variance</td><td>Actual sales − Budgeted sales</td><td>Actual profit − Budgeted profit (from sales)</td></tr>
+<tr><td>Price variance</td><td>AQ × (AP − BP)</td><td>Same: AQ × (AP − BP)</td></tr>
+<tr><td>Volume variance</td><td>BP × (AQ − BQ)</td><td>Standard profit/unit × (AQ − BQ)</td></tr>
+<tr><td>Mix variance</td><td>BP × (AQ − RBQ)</td><td>Std profit/unit × (AQ − RBQ); RBQ = total actual qty in budgeted mix</td></tr>
+<tr><td>Quantity variance</td><td>BP × (RBQ − BQ)</td><td>Std profit/unit × (RBQ − BQ). Volume = Mix + Quantity.</td></tr>
+</table>
+<p>BP/BQ = budgeted price/quantity; AP/AQ = actual. Sales price variance F when actual price higher — opposite sign logic to cost price variance. Margin approach is better for profit reconciliation because volume at sales value overstates profit effect.</p>
+<p><strong>Worked mini-example (material + labour):</strong> Standard per unit: material 5 kg @ ₹20, labour 2 hrs @ ₹50. Output 1,000 units. Actual: material 5,200 kg @ ₹22; labour 1,900 hrs @ ₹55. SQ = 5,000 kg, SH = 2,000 hrs. MCV = 1,00,000 − 1,14,400 = ₹14,400 A. MPV = 5,200×(20−22) = ₹10,400 A. MUV = 20×(5,000−5,200) = ₹4,000 A. Total 14,400 A ✓. LCV = 1,00,000 − 1,04,500 = ₹4,500 A. LRV = 1,900×(50−55) = ₹9,500 A. LEV = 50×(2,000−1,900) = ₹5,000 F. Net 4,500 A ✓. Story: dearer material and labour rates hurt; labour worked faster (fewer hours) partly offset.</p>
+<ul>
+<li><strong>Reconciliation of budgeted to actual profit:</strong> Budgeted profit ± sales variances (margin) ± cost variances (F add, A deduct) = Actual profit. This operating statement is a favourite structured question.</li>
+<li><strong>Investigate</strong> by size, trend, controllability and interdependence (cheap material → adverse usage/labour). Separate <em>planning</em> variances (standard outdated) from <em>operational</em> (performance).</li>
+</ul>
+<p class="trap"><strong>Traps:</strong> (1) SQ/SH always for <em>actual output</em>. (2) Price variance uses actual quantity; usage variance uses standard price — this split avoids double-counting joint price×quantity effect. (3) Idle time always adverse. (4) Favourable ≠ good if quality/sales suffered; adverse ≠ manager's fault if uncontrollable.</p>
+
+<h3>12. Budgetary control</h3>
+<p><strong>Budget</strong> = quantified future plan; <strong>budgetary control</strong> = compare actual, analyse variances, act, revise. Forecast = what <em>will</em> happen; budget = what <em>should</em> happen. <strong>Principal/key/limiting factor</strong> (usually sales demand) assessed first; all budgets built around it. Budget manual/committee/officer coordinate.</p>
+<table>
+<tr><th>Budget type</th><th>Content / note</th></tr>
+<tr><td>Sales budget</td><td>Units × price by product/region/period; usually principal factor, prepared first.</td></tr>
+<tr><td>Production budget</td><td>Units to produce = Budgeted sales + Desired closing stock − Opening stock.</td></tr>
+<tr><td>Material purchase/usage budget</td><td>Usage = production × usage/unit; Purchases = Usage + Closing stock − Opening stock (units and ₹).</td></tr>
+<tr><td>Labour budget</td><td>Hours by grade = production × hours/unit; cost, recruitment/training needs.</td></tr>
+<tr><td>Factory overhead, admin, selling &amp; distribution budgets</td><td>By expense head, fixed/variable split.</td></tr>
+<tr><td>Capital expenditure budget</td><td>Long-term asset purchases/projects, timing of cash outflow.</td></tr>
+<tr><td>Cash budget</td><td>Receipts and payments by period → closing cash, borrowing need/surplus. Based on cash timing (credit sales collected later, creditors paid later, depreciation excluded as non-cash). Methods: receipts-payments, adjusted P&amp;L, balance-sheet method.</td></tr>
+<tr><td>Master budget</td><td>Summary: budgeted P&amp;L + budgeted balance sheet, consolidating all functional budgets.</td></tr>
+<tr><td>Fixed (static) budget</td><td>For one level of activity; comparison unfair if actual volume differs.</td></tr>
+<tr><td>Flexible budget</td><td>Costs restated for actual activity level: fixed constant, variable per unit, semi-variable split. Essential for fair variance analysis/control.</td></tr>
+<tr><td>Rolling/continuous budget</td><td>Always covers next 12 months; add new month/quarter as one expires — keeps planning current.</td></tr>
+<tr><td>Zero-based budgeting (ZBB)</td><td>Every activity justified from zero each period via decision packages ranked by benefit/cost; no automatic carry-forward of last year. Cuts waste, but time-consuming; suits discretionary/service/government spending.</td></tr>
+<tr><td>Incremental budgeting</td><td>Last year ± adjustment; simple but perpetuates inefficiency (opposite of ZBB).</td></tr>
+<tr><td>Performance budgeting</td><td>Links funds to outputs/results and performance measures, not just inputs (public sector).</td></tr>
+<tr><td>Programme budgeting (PPBS)</td><td>Budgets by programme/objective across departments.</td></tr>
+<tr><td>Activity-based budgeting (ABB)</td><td>Budgets by activities/drivers (ABC logic forward-looking).</td></tr>
+<tr><td>Kaizen budgeting</td><td>Budget incorporates planned continuous cost reductions (Section 13).</td></tr>
+</table>
+<ul>
+<li><strong>Sequence:</strong> principal factor → sales → production → material/labour/overhead → admin/selling → capex → cash → master budget.</li>
+<li><strong>Advantages:</strong> planning, coordination, control by exception, appraisal. <strong>Limits:</strong> estimates, rigidity, time/cost, budget slack/padding, short-termism.</li>
+<li><strong>Responsibility accounting:</strong> assign to cost/profit/investment centres; separate controllable/uncontrollable; exception-based pyramid reporting.</li>
+</ul>
+<p><strong>Mini-example (flexible budget):</strong> Budget at 10,000 units: variable cost ₹30/unit, fixed ₹2,00,000 → total ₹5,00,000. Actual output 12,000 units, actual cost ₹5,80,000. Flexible budget = 12,000×30 + 2,00,000 = ₹5,60,000. True variance = ₹20,000 A — not ₹80,000 A against static budget (₹60,000 is volume effect, not inefficiency).</p>
+
+<h3>13. Modern techniques: JIT, Kaizen, 5S, Six Sigma, TQM</h3>
+<h4>Just-in-Time (JIT)</h4>
+<ul>
+<li><strong>Philosophy/system</strong> (Toyota Production System, Taiichi Ohno): produce/purchase only what is needed, when needed, in quantity needed — <em>pull</em> system driven by customer demand, vs traditional <em>push</em> production for stock. Aims: zero/minimum inventory, zero defects, zero set-up time, zero breakdowns, zero lead time — eliminate <strong>muda (waste)</strong>: overproduction, waiting, transport, over-processing, inventory, motion, defects (7 wastes; unused talent sometimes 8th).</li>
+<li><strong>Elements:</strong> <em>Kanban</em> (signal card/system authorising production/movement of next batch — controls pull and WIP), small batch sizes, quick set-up changeover (SMED), preventive maintenance, total quality control (quality at source, jidoka — stop line on defect), multi-skilled workers/cellular layout, reliable suppliers with frequent small deliveries, level scheduling (heijunka), continuous improvement.</li>
+<li><strong>Benefits:</strong> low inventory/working capital, defects exposed (inventory hides problems), short lead time. <strong>Risks:</strong> needs stable demand/dependable suppliers; low buffer = disruption risk.</li>
+<li><strong>Backflush costing</strong> with JIT: simplified accounting — costs flushed back at completion/sale using standard costs, minimal WIP tracking, few journal entries, because inventory negligible and cycle short.</li>
+</ul>
+<h4>Kaizen</h4>
+<ul>
+<li>Japanese <em>kai</em> (change) + <em>zen</em> (good): <strong>continuous improvement through small, incremental changes</strong> by everyone, every day — contrasted with innovation (large, one-time, technology-driven). Focus on process, waste elimination, standardise–improve–standardise cycle (PDCA: Plan-Do-Check-Act).</li>
+<li><strong>Kaizen costing:</strong> cost reduction target set for production phase (e.g. reduce variable cost x% per period); actual vs Kaizen target compared; responsibility with production team. Contrast: <em>standard costing</em> controls cost to meet existing standard (variance = actual vs standard, aim zero variance); <em>target costing</em> reduces cost at design stage before production; <em>Kaizen costing</em> reduces cost during production continuously. Sequence: target costing (design) → standard costing (control) + Kaizen costing (improve).</li>
+</ul>
+<h4>5S</h4>
+<table>
+<tr><th>S</th><th>Japanese</th><th>Meaning</th></tr>
+<tr><td>1. Sort</td><td>Seiri</td><td>Remove unnecessary items from workplace (red-tag).</td></tr>
+<tr><td>2. Set in order</td><td>Seiton</td><td>Place for everything, everything in place; labelled, easy to find/return.</td></tr>
+<tr><td>3. Shine</td><td>Seiso</td><td>Clean workplace/equipment; cleaning as inspection to spot leaks/defects.</td></tr>
+<tr><td>4. Standardise</td><td>Seiketsu</td><td>Rules/visual standards to maintain first 3S consistently.</td></tr>
+<tr><td>5. Sustain</td><td>Shitsuke</td><td>Discipline/self-discipline, audits, habit — hardest S.</td></tr>
+</table>
+<p>Sometimes <strong>6S</strong> adds Safety. Benefits: less searching/waiting, fewer accidents/defects, better quality/morale, foundation for JIT/TPM/lean. 5S is workplace organisation, not merely housekeeping.</p>
+<h4>Six Sigma</h4>
+<ul>
+<li>Data-driven quality methodology (Motorola, 1980s; popularised by GE) aiming near-perfection: <strong>3.4 defects per million opportunities (DPMO)</strong> at Six Sigma level. Sigma level measures process capability/variation: higher sigma = fewer defects. Reference: 3 sigma ≈ 66,807 DPMO; 4 sigma ≈ 6,210; 5 sigma ≈ 233; 6 sigma ≈ 3.4 (with 1.5 sigma shift convention).</li>
+<li><strong>DMAIC</strong> for improving existing process: <strong>D</strong>efine (problem, customer CTQ — critical to quality), <strong>M</strong>easure (baseline, data), <strong>A</strong>nalyse (root causes), <strong>I</strong>mprove (solutions), <strong>C</strong>ontrol (sustain gains, control charts). <strong>DMADV</strong> for new product/process design: Define-Measure-Analyse-Design-Verify (DFSS).</li>
+<li><strong>Tools:</strong> Pareto chart (vital few causes), fishbone/Ishikawa cause-effect diagram, control charts/SPC (statistical process control), histogram, scatter diagram, check sheet, flowchart — the 7 QC tools; FMEA (failure mode &amp; effects analysis), hypothesis testing, regression, design of experiments.</li>
+<li><strong>Belts:</strong> Champion, Master Black Belt (mentor), Black Belt (full-time leader), Green Belt (part-time), Yellow/White (awareness). <strong>Lean Six Sigma</strong> = lean waste + Six Sigma variation. <strong>TQM:</strong> organisation-wide customer-focused improvement, prevention over inspection; cost of quality = prevention + appraisal + internal + external failure.</li>
+<li><strong>Benchmarking:</strong> compare with best-in-class. <strong>BPR:</strong> radical process redesign (vs Kaizen incremental). <strong>TPM:</strong> operator-involved maintenance, zero breakdowns; OEE = availability × performance × quality.</li>
+</ul>
+
+<h3>14. Rapid formula sheet &amp; final traps</h3>
+<table>
+<tr><th>Item</th><th>Formula</th></tr>
+<tr><td>EOQ / EBQ</td><td>√(2AO/C) &nbsp;/&nbsp; √(2AS/C)</td></tr>
+<tr><td>Halsey / Rowan bonus</td><td>½×Time saved×Rate &nbsp;/&nbsp; (Time saved÷Std time)×Time taken×Rate</td></tr>
+<tr><td>Overhead rate / absorbed</td><td>Budgeted OH÷Budgeted base &nbsp;/&nbsp; Actual base×Rate</td></tr>
+<tr><td>Process cost/unit</td><td>(Process cost − Normal loss scrap)÷(Input − Normal loss units)</td></tr>
+<tr><td>Contract notional profit</td><td>Work certified + Cost of uncertified − Cost to date</td></tr>
+<tr><td>Contribution / P/V / BEP</td><td>Sales−Variable cost &nbsp;/&nbsp; Contribution÷Sales &nbsp;/&nbsp; Fixed cost÷Contribution per unit (or ÷P/V for ₹)</td></tr>
+<tr><td>MOS / Profit / Target sales</td><td>Actual−BEP &nbsp;/&nbsp; MOS×P/V &nbsp;/&nbsp; (FC+Target profit)÷P/V</td></tr>
+<tr><td>Absorption−Marginal profit</td><td>(Closing stock−Opening stock units)×Fixed OH rate/unit</td></tr>
+<tr><td>Material variances</td><td>Price AQ(SP−AP); Usage SP(SQ−AQ); Mix SP(RSQ−AQ); Yield SP(SQ−RSQ)</td></tr>
+<tr><td>Labour variances</td><td>Rate AH(SR−AR); Efficiency SR(SH−AH worked); Idle = Idle hrs×SR (A)</td></tr>
+<tr><td>Fixed OH variances</td><td>Expenditure Budgeted−Actual; Volume SR(SH−Budgeted hrs); Capacity SR(AH−Budgeted hrs); Efficiency SR(SH−AH)</td></tr>
+<tr><td>Sales variances</td><td>Price AQ(AP−BP); Volume BP or Std profit×(AQ−BQ); Mix ×(AQ−RBQ); Quantity ×(RBQ−BQ)</td></tr>
+<tr><td>Target cost / Transfer price floor</td><td>Target price−Desired profit &nbsp;/&nbsp; Incremental cost+Opportunity cost</td></tr>
+<tr><td>Efficiency / Capacity / Activity ratio</td><td>SH÷AH &nbsp;/&nbsp; AH÷Budgeted hrs &nbsp;/&nbsp; SH÷Budgeted hrs (all ×100)</td></tr>
+</table>
+<ul>
+<li><strong>Classification traps:</strong> depreciation is fixed (time basis) or variable (units basis) by method; sales commission variable; supervisor salary step-fixed/semi-variable; direct vs indirect depends on cost object — factory manager salary indirect to product, direct to factory cost centre.</li>
+<li><strong>Decision traps:</strong> sunk cost and allocated unavoidable fixed cost never decide; opportunity cost decides though absent from books; contribution per limiting factor, not per unit, ranks products; joint cost never decides further processing; buy price compared with relevant make cost, not full absorption cost.</li>
+<li><strong>Volume traps:</strong> fixed cost per unit changes with volume, total does not (relevant range); BEP/P/V unchanged by volume alone; absorption profit rises by producing for stock — a reporting effect, not real performance.</li>
+<li><strong>Quality-modern traps:</strong> JIT is pull, Kanban authorises production; Kaizen small-continuous vs BPR radical; 5S order Sort-Set-Shine-Standardise-Sustain; Six Sigma 3.4 DPMO, DMAIC existing process, DMADV new design; target costing price-led at design, Kaizen costing in production, standard costing control to standard.</li>
+<li><strong>Exam technique:</strong> formula → substitute → label F/A, units/₹ → one-line interpretation; flex standards/budgets to actual output first.</li>
+</ul>
+</main><footer>Compact revision notes. Verify with official SEBI advertisement dated 29 Jan 2027.</footer></body></html>
